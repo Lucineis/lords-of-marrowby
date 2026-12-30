@@ -39,7 +39,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.short}</a>`:""}
  <p class="said">"${m.quote}"</p>
  <h3>Who you are</h3><div class="girl"></div><p>${m.you}</p>
- <h3>His ${["ten","eleven","twelve"][m.ch.length-10]} chapters</h3><ol>${m.ch.map(c=>`<li>${c}</li>`).join("")}</ol>
+ <h3>His ten chapters</h3><ol>${m.ch.map(c=>`<li>${c}</li>`).join("")}</ol>
  <div id="hatbox">${hatbox(m)}</div>
  <h3>${m.bonus?"What he's done to everybody":"The others"}</h3>${ties(m)}
  <button class="copy btn quiet">Copy the link to this page</button></div></div>`;
