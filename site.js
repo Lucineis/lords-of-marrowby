@@ -38,12 +38,11 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p class="meta">${m.bonus?`The bonus chapter. Looks ${m.age}. Lives on ${m.house}, but don't tell anybody.`:`${m.title}, ${m.age}. Lives at ${m.house.replace(/^The /,"the ")}.`}</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.short}</a>`:""}
  <p class="said">"${m.quote}"</p>
- <h3>Who you are</h3><div class="girl"></div><p>${m.you}</p>
+
  <h3>His ten chapters</h3><ol>${m.ch.map(c=>`<li>${c}</li>`).join("")}</ol>
  <div id="hatbox">${hatbox(m)}</div>
  <h3>${m.bonus?"What he's done to everybody":"The others"}</h3>${ties(m)}
  <button class="copy btn quiet">Copy the link to this page</button></div></div>`;
- pic("girls/"+m.id,src=>{const g=$(".girl",dlg);if(g&&location.hash.slice(1)===m.id)g.innerHTML=`<img src="${src}" alt="" style="width:9rem;margin:.6rem 0;border:6px solid ${m.c}">`});
  if(!dlg.open){home=scrollY;dlg.showModal()}dlg.scrollTop=0;document.title=m.name+" | The Lords of Marrowby"}
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".close"))dlg.close();
  if(e.target.id==="steal"){const m=by(location.hash.slice(1));if(m&&!hats.includes(m.id)){hats.push(m.id);keep();count();
