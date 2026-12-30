@@ -21,9 +21,7 @@ a{color:inherit}
 .hero .wrap{position:relative;text-align:center;padding-top:clamp(3rem,9svh,6rem);pointer-events:none}
 h1{font-size:clamp(2.3rem,11.7vw,6.2rem);max-width:12ch;margin-inline:auto;color:#fff3dc;text-shadow:0 3px 0 #4a1530}
 .hero .wrap p{font-style:italic;font-size:1.35rem;margin-top:.9rem;color:#ffe3b4}
-.lit{fill:var(--lamp)}.lit>*{animation:lamp .5s both}
 @keyframes lamp{from{opacity:0}}
-.goat{cursor:pointer}.goat:focus{outline:0}.goat:focus-visible path{stroke:var(--lamp)}
 .goat.hop{animation:hop .5s}
 @keyframes hop{30%{transform:translateY(-34px) rotate(-8deg)}60%{transform:translateY(0)}80%{transform:translateY(-8px)}}
 .bleat{position:absolute;left:0;right:0;bottom:4.4rem;text-align:center;font-style:italic;width:fit-content;max-width:calc(100% - 2rem);margin:auto;padding:.4rem 1rem;background:#170e18;color:#ffe3b4}
@@ -151,3 +149,26 @@ dialog::backdrop{background:#0d040ccc}
 .barlink svg{position:static;width:22px;height:22px;fill:none;stroke:#ff6b9d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.barlink ellipse{stroke:#ffd88f}
 .tobar{display:inline-flex;align-items:center;gap:16px;max-width:100%;margin-top:26px;padding:16px 22px 0 16px;border-radius:16px;background:#3a0d28;color:#fbeef4!important;text-align:left;text-decoration:none;border-bottom:7px solid #c58f45;line-height:1.35}
 .tobar svg{flex:none;width:58px;height:auto;margin-bottom:-1px;overflow:visible;transition:transform .25s}.tobar:hover>svg{transform:rotate(-5deg) translateY(-4px)}.tobar span{padding-bottom:14px}.tobar b{display:block;color:#ffd88f;font-size:1.15em}
+
+/* painted town at the top. The goat is his own picture, so that he can still hop */
+.hero{--h:calc(min(max(100svh,600px),1000px) - 3.4rem);--W:max(100vw,calc(var(--h)*1.5));background:#4c0c1c}
+.stage{position:absolute;width:var(--W);aspect-ratio:3/2;left:calc((100vw - var(--W))*.6);top:calc((var(--h) - var(--W)/1.5)*.35)}
+.stage>img{display:block;width:100%;height:100%}
+.goat{position:absolute;left:63.8%;top:28.91%;width:4.17%}.goat img{display:block;width:100%;height:auto}.goat::before{content:"";position:absolute;inset:-14px}
+.goat.hop{animation:hop .5s}.goat:focus-visible{outline:3px solid var(--lamp);outline-offset:4px}
+.lamps i{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(#ffc65ccc,#ff9a2e55 32%,#ff8a0000 68%);mix-blend-mode:screen;animation:lamp .6s both,gutter 6s infinite}
+@keyframes gutter{0%,41%,46%,70%,100%{opacity:1}43%{opacity:.35}73%{opacity:.6}}
+h1{text-shadow:0 3px 0 #4a1530,0 0 22px #3a0815}.hero .wrap p{text-shadow:0 1px 3px #3a0815,0 0 12px #3a0815}
+@media(max-width:759px){
+ .hero{--W:max(200vw,calc(var(--h)*1.06))}
+ .stage{left:calc((100vw - var(--W))*.45);top:auto;bottom:3.4rem;-webkit-mask:linear-gradient(#0000,#000 24%);mask:linear-gradient(#0000,#000 24%)}
+ .hero .wrap{padding-top:clamp(4rem,9svh,6rem)}
+}
+@media(min-width:760px){
+ .hero .wrap{width:auto;margin:0;padding:max(4.8rem,11svh) 0 0 clamp(2.5rem,5vw,6rem);text-align:left}
+ h1{white-space:normal;font-size:min(5.8vw,13svh,7.4rem);max-width:9.2em;margin:0}.hero .wrap p{font-size:1.6rem}
+}
+
+/* painted map */
+.mapbox svg{box-shadow:0 0 0 4px #8a5f22,0 0 0 7px #e9c777,0 16px 40px #0a1a22aa}
+.pin .dot{filter:drop-shadow(0 1px 3px #000)}
