@@ -2,7 +2,7 @@
 
 Eleven rich, ruined Regency lords, one gray town, and a goat. A roleplay series by Luci.
 
-https://crazy4oat.github.io/lords-of-marrowby/
+https://lucineis.github.io/lords-of-marrowby/
 
 - Bot links go in `links.js`.
 - Girls' pictures go in `img/girls/`, named after the lord (`gideon.jpg`).
