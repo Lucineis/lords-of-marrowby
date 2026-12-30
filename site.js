@@ -12,8 +12,8 @@ function pic(path,cb){if(path in found){found[path]&&cb(found[path]);return}
 let hats=[];try{hats=JSON.parse(localStorage.getItem("marrowby-hats")||"[]").filter(h=>LORDS.some(m=>m.id===h))}catch(e){}
 const keep=()=>{try{localStorage.setItem("marrowby-hats",JSON.stringify(hats))}catch(e){}};
 
-$(".hang").innerHTML=LORDS.map(m=>`<a class="port" data-hat="${m.id}" href="#${m.id}"><span class="fr"><img src="img/men/${m.id}.jpg" alt="" loading="lazy"><span class="gone">${HAT}</span></span><b>${m.name}</b><span>${m.title}</span></a>`).join("")
- +`<button class="port crooked"><span class="fr"><img src="img/goat.jpg" alt="" loading="lazy"></span><b>Bonaparte</b><span>Nobody invited him</span></button>`;
+$(".hang").innerHTML=LORDS.map(m=>`<a class="port" data-hat="${m.id}" href="#${m.id}"><span class="fr"><img src="img/men/${m.id}.jpg" alt="" loading="lazy"><span class="gone">${HAT}</span><i class="gilt"></i><i class="crest"></i></span><b>${m.name}</b><span>${m.title}</span></a>`).join("")
+ +`<button class="port crooked"><span class="fr"><img src="img/goat.jpg" alt="" loading="lazy"><i class="gilt"></i></span><b>Bonaparte</b><span>Nobody invited him</span></button>`;
 $(".hang").insertAdjacentHTML("afterend",'<div class="bribe" id="hats" tabindex="-1"></div>');
 function count(){const n=hats.length,all=n===LORDS.length;
  document.querySelectorAll("[data-hat]").forEach(a=>a.classList.toggle("robbed",hats.includes(a.dataset.hat)));
@@ -34,8 +34,8 @@ function hatbox(m){if(!m.hat)return"";const t=hats.includes(m.id);
  return`<div class="hat ${t?"taken":""}">${HAT}<div>${t?`<b>You've got his hat.</b><p>${m.hat}</p><p>${hats.length===LORDS.length?"That's all eleven. The goat will see you now.":`That's ${hats.length} of 11.`}</p>`:`<button class="btn" id="steal">Steal his hat</button>`}</div></div>`}
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
  const link=(window.BOT_LINKS||{})[m.id];dlg.style.setProperty("--c",m.c);
- dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"></div><div class="info">
- <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p class="meta">${m.bonus?`The bonus chapter. Looks ${m.age}. Lives on ${m.house}, but don't tell anybody.`:`${m.title}, ${m.age}. Lives at ${m.house.replace(/^The /,"the ")}.`}</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
+ dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"><i class="gilt"></i></div><div class="info">
+ <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="meta">${m.bonus?`The bonus chapter. Looks ${m.age}. Lives on ${m.house}, but don't tell anybody.`:`${m.title}, ${m.age}. Lives at ${m.house.replace(/^The /,"the ")}.`}</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.short}</a>`:""}
  <p class="said">"${m.quote}"</p>
 
@@ -71,7 +71,7 @@ for(const m of MEN)for(const k in m.ties){const key=[m.id,k].sort().join();if(se
  const mx=(x+u)/2,my=(y+v)/2;l.setAttribute("d",m.bonus?`M${x} ${y}L${u} ${v}`:`M${x} ${y}Q${mx*.55+320*.45} ${my*.55+322*.45} ${u} ${v}`);l.setAttribute("class","tie");if(m.bonus)l.style.opacity=.35;l.dataset.k=key;ws.append(l)}
 const linked=(a,b)=>seen.has([a,b].sort().join());
 for(const m of MEN){const g=document.createElementNS(NS,"g"),[x,y]=pos[m.id];g.setAttribute("class","node");g.dataset.id=m.id;g.setAttribute("aria-label",m.name);g.setAttribute("transform",`translate(${x} ${y})`);
- g.innerHTML=`<image href="img/heads/${m.id}.jpg" x="-50" y="-50" width="100" height="100" clip-path="url(#disc)"/><circle r="50"/><text y="76">${m.short}</text>`;press(g,()=>web(m));ws.append(g)}
+ g.innerHTML=`<image href="img/heads/${m.id}.jpg" x="-50" y="-50" width="100" height="100" clip-path="url(#disc)"/><circle r="50"/><circle class="in" r="44"/><text y="76">${m.short}</text>`;press(g,()=>web(m));ws.append(g)}
 function web(m){ws.querySelectorAll(".tie").forEach(l=>{const on=l.dataset.k.split(",").includes(m.id)&&(m.bonus||!l.dataset.k.includes("bonaparte"));l.classList.toggle("on",on);if(l.dataset.k.includes("bonaparte"))l.style.opacity=on?1:0});
  ws.querySelectorAll(".node").forEach(g=>{g.classList.toggle("on",g.dataset.id===m.id);g.classList.toggle("dim",g.dataset.id!==m.id&&!linked(m.id,g.dataset.id))});
  const back=LORDS.filter(o=>o.ties[m.id]&&!m.ties[o.id]);
@@ -82,3 +82,11 @@ $(".secrets").innerHTML=SECRETS.map(s=>`<button class="secret" aria-expanded="fa
 $(".secrets").addEventListener("click",e=>{const b=e.target.closest(".secret");b&&b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!=="true")});
 
 const v=$("footer video");new IntersectionObserver(([e])=>{if(e.isIntersecting&&!still)v.play().catch(()=>{});else v.pause()},{rootMargin:"200px"}).observe(v);
+
+// it snowed in June
+if(!still){const c=$(".snow"),x=c.getContext("2d");let W,H,on=false,F=[];
+ const size=()=>{const k=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=W*k;c.height=H*k;x.setTransform(k,0,0,k,0,0)};size();addEventListener("resize",size);
+ F=Array.from({length:46},()=>({x:Math.random(),y:Math.random(),r:.7+Math.random()*1.9,v:.022+Math.random()*.03,p:Math.random()*7}));
+ let t0=0;const draw=t=>{if(!on)return;const d=Math.min((t-t0)/1000,.1);t0=t;x.clearRect(0,0,W,H);x.fillStyle="#ffeeda";
+  for(const f of F){f.y+=f.v*d;if(f.y>1.02){f.y=-.02;f.x=Math.random()}x.globalAlpha=.3+f.r*.2;x.beginPath();x.arc(f.x*W+Math.sin(t/2400+f.p)*14,f.y*H,f.r,0,7);x.fill()}requestAnimationFrame(draw)};
+ new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was)requestAnimationFrame(t=>{t0=t;draw(t)})}).observe(c)}

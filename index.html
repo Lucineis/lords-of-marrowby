@@ -11,35 +11,36 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2a1a3a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233b1436'/><path fill='%23ffcf6b' d='M10 6h12v15h5v4H5v-4h5z'/><path fill='%233b1436' d='M10 17h12v3H10z'/></svg>">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="hero" id="top">
 <a class="barlink" href="/" aria-label="Back to the bar: all of Luci&#39;s series"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18c0 6-4 8-9 8S3 15 3 9zM12 17v5M8 22h8"/><ellipse cx="12" cy="4" rx="5" ry="1.700"/></svg>The bar</a>
 <div class="stage"><img src="img/hero.jpg" width="1536" height="1024" alt="" fetchpriority="high"><div class="lamps" aria-hidden="true"><i style="left:82.49%;top:67.38%;width:7%;animation-delay:0.00s,-0.0s"></i><i style="left:70.44%;top:64.94%;width:5%;animation-delay:0.35s,-1.7s"></i><i style="left:64.71%;top:67.87%;width:4%;animation-delay:0.70s,-3.4s"></i><i style="left:61.59%;top:72.27%;width:4%;animation-delay:1.05s,-5.1s"></i><i style="left:65.82%;top:78.12%;width:7%;animation-delay:1.40s,-0.8s"></i><i style="left:55.53%;top:74.71%;width:4%;animation-delay:1.75s,-2.5s"></i><i style="left:42.25%;top:75.98%;width:4%;animation-delay:2.10s,-4.2s"></i><i style="left:86.39%;top:75.00%;width:5%;animation-delay:2.45s,-5.9s"></i><i style="left:23.96%;top:80.08%;width:4%;animation-delay:2.80s,-1.6s"></i><i style="left:32.88%;top:80.57%;width:3%;animation-delay:3.15s,-3.3s"></i><i style="left:72.46%;top:77.15%;width:5%;animation-delay:3.50s,-5.0s"></i><i style="left:81.32%;top:75.20%;width:4%;animation-delay:3.85s,-0.7s"></i></div><button class="goat" id="goat" aria-label="There is a goat on the church roof"><img src="img/goat-roof.png" width="64" height="70" alt=""></button></div>
-<div class="wrap"><h1>The Lords of Marrowby</h1><p>Rich. Ruined. Yours.</p></div>
+<div class="wrap"><h1>The Lords of Marrowby</h1><p>Rich. Ruined. Yours.</p></div><canvas class="snow" aria-hidden="true"></canvas>
 <p class="bleat" role="status"></p>
 <nav aria-label="Sections"><a href="#lords">The lords</a><a href="#start">Where to start</a><a href="#map">The map</a><a href="#web">Who's who</a></nav>
 </header>
 <main>
-<section class="sheet"><div class="wrap">
-<h2>There was no summer this year</h2>
+<section class="hall"><div class="wrap"><div class="letter"><div class="paper">
+<h2>There was no summer this year</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt="">
 <p class="lede">It's 1816. It snowed in June, the sunsets are the color of blood, and nobody knows why. In a small gray fishing town on the Yorkshire coast, there are eleven very rich, very handsome, very unhappy men.</p>
 <p class="lede">Each one has his own story, and you're somebody new in every one. They all know each other. They've all lost a hat.</p>
-<h3>How things are done here</h3>
+</div><img class="seal" src="img/room/seal.webp" width="220" height="220" alt=""></div>
+<h2 class="small">How things are done here</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt="">
 <dl>
-<div><dt>The lamps</dt><dd>You light one in the window for everybody that the house has lost, so that they can find their way back. From the sea, it looks as if the whole town's waiting up.</dd></div>
-<div><dt>The Net</dt><dd>At the Herring Fair, they hang a net of lanterns over Fish Street. If he's caught under the middle one with you, he has to kiss you or pay a guinea.</dd></div>
-<div><dt>Salt</dt><dd>If you make a promise with sea salt in your hand, you'd better keep it. Otherwise the sea takes something.</dd></div>
-<div><dt>Low Night</dt><dd>Once a year, the tide goes out so far that you can walk to the drowned church. Until it turns, everybody has to tell the truth. It never goes well.</dd></div>
+<div><dt><img src="img/room/cameo-lamp.webp" width="176" height="216" alt="" loading="lazy">The lamps</dt><dd>You light one in the window for everybody that the house has lost, so that they can find their way back. From the sea, it looks as if the whole town's waiting up.</dd></div>
+<div><dt><img src="img/room/cameo-net.webp" width="176" height="216" alt="" loading="lazy">The Net</dt><dd>At the Herring Fair, they hang a net of lanterns over Fish Street. If he's caught under the middle one with you, he has to kiss you or pay a guinea.</dd></div>
+<div><dt><img src="img/room/cameo-salt.webp" width="176" height="216" alt="" loading="lazy">Salt</dt><dd>If you make a promise with sea salt in your hand, you'd better keep it. Otherwise the sea takes something.</dd></div>
+<div><dt><img src="img/room/cameo-low.webp" width="176" height="216" alt="" loading="lazy">Low Night</dt><dd>Once a year, the tide goes out so far that you can walk to the drowned church. Until it turns, everybody has to tell the truth. It never goes well.</dd></div>
 </dl></div></section>
-<section class="gallery" id="lords"><div class="wrap"><h2>The lords</h2><p class="lede">Tap a portrait to meet him. While you're in there, you may as well steal his hat.</p><div class="hang"></div></div></section>
-<section class="start" id="start"><div class="wrap"><h2>Where to start</h2><p class="lede">You can play them in any order. The Colonel's was written first, and he makes a good front door.</p><div class="mood" role="group" aria-label="Pick a mood"></div><div class="picks" aria-live="polite"></div></div></section>
-<section class="map" id="map"><div class="wrap"><h2>Ten miles of bad weather</h2><p class="lede">Every house has a lamp lit. Tap one.</p><div class="mapbox"><svg id="mapsvg" viewBox="0 0 400 480" role="group" aria-label="Map of the coast around Marrowby">
+<section class="gallery" id="lords"><div class="wrap"><h2>The lords</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="lede">Tap a portrait to meet him. While you're in there, you may as well steal his hat.</p><div class="hang"></div></div></section>
+<section class="start" id="start"><div class="wrap"><h2>Where to start</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="lede">You can play them in any order. The Colonel's was written first, and he makes a good front door.</p><div class="mood" role="group" aria-label="Pick a mood"></div><div class="picks" aria-live="polite"></div></div></section>
+<section class="map" id="map"><div class="wrap"><h2>Ten miles of bad weather</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="lede">Every house has a lamp lit. Tap one.</p><div class="mapbox"><div class="chart"><svg id="mapsvg" viewBox="0 0 400 480" role="group" aria-label="Map of the coast around Marrowby">
 <image href="img/map.jpg" width="400" height="480"/>
-</svg><div class="place" aria-live="polite"></div></div></div></section>
-<section class="who" id="web"><div class="wrap"><h2>Who's not speaking to who</h2><p class="lede">Tap a man to see his friends and his enemies. Tap the one in the middle to see what he ate.</p><div class="webbox"><svg id="websvg" viewBox="0 0 640 680" role="group" aria-label="How the lords are connected"></svg><div class="webtext" aria-live="polite"></div></div></div></section>
-<section class="sheet dark" id="secrets"><div class="wrap"><h2>What Low Night brings out</h2><p class="lede">These give away the biggest secrets. Light a lamp only if you've finished his story, or if you can't help yourself.</p><div class="secrets"></div></div></section>
+</svg><i class="gilt" aria-hidden="true"></i></div><div class="place" aria-live="polite"></div></div></div></section>
+<section class="who" id="web"><div class="wrap"><h2>Who's not speaking to who</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="lede">Tap a man to see his friends and his enemies. Tap the one in the middle to see what he ate.</p><div class="webbox"><svg id="websvg" viewBox="0 0 640 680" role="group" aria-label="How the lords are connected"></svg><div class="webtext" aria-live="polite"></div></div></div></section>
+<section class="night" id="secrets"><div class="wrap"><h2>What Low Night brings out</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="lede">These give away the biggest secrets. Light a lamp only if you've finished his story, or if you can't help yourself.</p><div class="secrets"></div></div></section>
 </main>
 <footer><video muted loop playsinline preload="none" poster="img/gallery.jpg" aria-label="All eleven lords in gold frames, and a goat"><source src="img/gallery.mp4" type="video/mp4"></video><div class="wrap"><p>The Lords of Marrowby is a series of roleplay stories by Luci. It's all made up, and everybody in it is an adult.</p><p>No goats were suppressed.</p><p><a href="#top">Back to the harbor</a></p><a class="tobar" href="/"><svg viewBox="0 0 100 194" aria-hidden="true"><defs><linearGradient id="vpg" x1="0" x2="1"><stop stop-color="#5a1f52"></stop><stop offset=".45" stop-color="#c06ad0"></stop><stop offset="1" stop-color="#5a1f52"></stop></linearGradient><clipPath id="vpc"><path d="M40 36h20v24h16q9 0 9 9v115q0 8-8 8H23q-8 0-8-8V69q0-9 9-9h16z"></path></clipPath></defs>
 <path d="M40 36h20v24h16q9 0 9 9v115q0 8-8 8H23q-8 0-8-8V69q0-9 9-9h16z" fill="#fff" fill-opacity=".13"></path><g clip-path="url(#vpc)"><path d="M0 80q25 -6 50 0t50 0V194H0z" fill="url(#vpg)"></path><path d="M0 178h100v16H0z" fill="#000" opacity=".22"></path><path d="M22 68h6V186h-6zM32 68h2V186h-2z" fill="#fff" opacity=".38"></path></g>
@@ -47,5 +48,5 @@
 <path d="M39 36h22v8H39z" fill="#c58f45"></path><path d="M39 36h9v8h-9z" fill="#ffe3a8"></path><circle cx="50" cy="29" r="8" fill="#5a1f52"></circle><path d="M50 21a8 8 0 0 0-8 8h8z" fill="#c06ad0"></path>
 <rect x="28" y="107" width="44" height="46" rx="4" fill="#fff3d6"></rect><rect x="30.500" y="109.5" width="39" height="41" rx="2.500" fill="none" stroke="#b07a34"></rect><svg x="36" y="116" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" color="#5a1540"><path d="M7 4h10l-1 12h5v3H3v-3h5z"></path></svg></svg><span><b>Back to the bar</b>Sorry about the menu. Bonaparte ate it.</span></a></div></footer>
 <dialog id="prof" aria-labelledby="pname"></dialog>
-<script src="links.js"></script><script src="data.js?v=3"></script><script src="site.js?v=3"></script>
+<script src="links.js"></script><script src="data.js?v=3"></script><script src="site.js?v=4"></script>
 </body></html>

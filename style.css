@@ -172,3 +172,109 @@ h1{text-shadow:0 3px 0 #4a1530,0 0 22px #3a0815}.hero .wrap p{text-shadow:0 1px 
 /* painted map */
 .mapbox svg{box-shadow:0 0 0 4px #8a5f22,0 0 0 7px #e9c777,0 16px 40px #0a1a22aa}
 .pin .dot{filter:drop-shadow(0 1px 3px #000)}
+
+/* ---- the grand house: every section is a room ---- */
+:root{--gold:linear-gradient(180deg,#fff4d0 8%,#f3cf83 38%,#c98f3c 62%,#f6dc9c 92%);--room:url(img/room/plum.webp)}
+.hero .wrap{z-index:2}.snow{position:absolute;inset:0 0 3.4rem;width:100%;height:calc(100% - 3.4rem);pointer-events:none}
+.hero nav{background:linear-gradient(#2c0d22,#170e18);box-shadow:0 -1px 0 #6b431a,0 -4px 0 #e2b968,0 -5px 0 #6b431a}
+section h2,.info h2{text-align:center;margin-inline:auto;padding-bottom:.08em}
+section h2,.place h3,.webtext h3{color:#efc777;background:var(--gold);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:#0000;filter:drop-shadow(0 2px 1px #0a0208b0)}
+.fl{display:block;width:min(100%,24rem);height:auto;margin:.7rem auto 0}
+section .lede{text-align:center;margin-inline:auto;text-wrap:pretty}
+.gilt{position:absolute;pointer-events:none;border:var(--g,34px) solid #0000;border-image:url(img/room/frame.webp) 120 stretch;inset:0}
+/* carved cornice along the top of a room */
+.hall::before,.gallery::before,.who::before,.map::before{content:"";position:absolute;inset:0 0 auto;height:44px;background:url(img/room/cornice.webp) 50% 0/auto 44px repeat-x;box-shadow:0 14px 22px #0a020899}
+.hall,.gallery,.who,.map{padding-top:calc(clamp(3.6rem,9vw,6rem) + 44px)}
+.hall,.gallery{background:radial-gradient(90% 34rem at 50% 6rem,#ffb8662e,#0000),var(--room) 50% 0/200px 300px,var(--plum)}
+.who{background:radial-gradient(90% 34rem at 50% 8rem,#ffd58a26,#0000),url(img/room/green.webp) 50% 0/200px 300px,#0e2a28}
+.map{background:radial-gradient(80% 40rem at 50% 30%,#3d6273,var(--sea) 70%,#152a34)}
+
+/* the invitation. Something has been at the corner */
+.letter{position:relative;max-width:46rem;margin:auto;filter:drop-shadow(0 18px 22px #0a0208b3)}
+.paper{padding:clamp(3rem,8vw,4.6rem) clamp(1.7rem,8vw,5rem) clamp(5.6rem,12vw,6.6rem);color:#2b1c22;background:linear-gradient(#0000 0 0) padding-box,radial-gradient(120% 90% at 50% 30%,#fdf7ea,#efe2c8 78%,#dcc69c);
+ -webkit-mask:radial-gradient(circle 34px at calc(100% + 2px) calc(100% - 92px),#0000 97%,#000) 0 0/100% 100%,radial-gradient(circle 33px at calc(100% - 26px) calc(100% - 56px),#0000 97%,#000),radial-gradient(circle 30px at calc(100% - 62px) calc(100% - 26px),#0000 97%,#000),radial-gradient(circle 24px at calc(100% - 98px) 100%,#0000 97%,#000),radial-gradient(circle 52px at 100% 100%,#0000 97%,#000);-webkit-mask-composite:source-in;
+ mask:radial-gradient(circle 34px at calc(100% + 2px) calc(100% - 92px),#0000 97%,#000),radial-gradient(circle 33px at calc(100% - 26px) calc(100% - 56px),#0000 97%,#000),radial-gradient(circle 30px at calc(100% - 62px) calc(100% - 26px),#0000 97%,#000),radial-gradient(circle 24px at calc(100% - 98px) 100%,#0000 97%,#000),radial-gradient(circle 52px at 100% 100%,#0000 97%,#000);mask-composite:intersect}
+.paper::before,.paper::after{content:"";position:absolute;pointer-events:none;inset:12px;border:2px solid #a8782f}
+.paper::after{inset:18px;border-width:1px;-webkit-mask:none}
+.paper h2{color:#5c1230;background:none;-webkit-text-fill-color:currentColor;filter:none;font-size:clamp(1.95rem,8.3vw,3.4rem)}
+.seal{position:absolute;left:50%;bottom:-40px;width:104px;height:104px;margin-left:-52px;filter:drop-shadow(0 5px 6px #0a020899)}
+h2.small{font-size:clamp(1.75rem,7.4vw,2.9rem);margin-top:6.4rem}
+.hall dl{grid-template-columns:1fr;gap:1.8rem;margin-top:2rem}
+.hall dl div,.hall dl div+div{border:0;padding:0 0 0 6.3rem;position:relative;min-height:6.6rem}
+.hall dt{font:400 1.4rem/1.15 Fat,serif;color:var(--lamp)}.hall dt img{position:absolute;left:0;top:.1rem;width:5.1rem;height:auto;filter:drop-shadow(0 6px 7px #0a020899)}
+.hall dd{margin-top:.35rem;text-shadow:0 1px 2px var(--plum)}
+
+/* portraits on silk */
+.hang{gap:3rem 1.3rem;margin-top:3.4rem}
+.port .fr{padding:0;background:none;box-shadow:0 14px 20px #0a0208a6;margin:0 2px}
+.port .fr>img{box-shadow:none;aspect-ratio:3/4.1}
+.port .gilt{inset:-9px;aspect-ratio:auto;width:auto;box-shadow:none;--g:44px}
+.port .crest{position:absolute;left:50%;top:-33px;width:104px;aspect-ratio:36/13;transform:translateX(-50%);box-shadow:none;background:url(img/room/crest.webp) 0 0/100% 100%;filter:drop-shadow(0 3px 3px #0a020899)}
+.port b{position:relative;z-index:1;font:400 1.06rem/1.15 Fat,serif;color:var(--lamp);margin-top:1.35rem;text-shadow:0 1px 3px #1d0619}
+.port>span:last-child{margin-top:.2rem;text-shadow:0 1px 3px #1d0619}
+.port .gone{inset:auto auto 20px 20px}
+.crooked .fr{margin-top:0}
+.bribe{position:relative;margin-top:3.6rem;padding:3.1rem 2.5rem 3rem;text-align:center;background:radial-gradient(#4a1a41,#1f071c)}
+.bribe h3{font:400 1.6rem/1.15 Fat,serif;color:var(--lamp)}.bribe p{margin:.6rem auto 0;max-width:30rem}.bribe .row{margin-inline:auto}.bribe .btns{justify-content:center}
+.btn,.mood button[aria-pressed=true]{background:linear-gradient(#ffe9b0,#efc265 48%,#d99f3f 52%,#f3cc78);box-shadow:inset 0 0 0 1px #fff2c4,0 0 0 1px #7a4d17,0 4px 9px #0a020880}
+.btn.quiet{background:none;box-shadow:inset 0 0 0 1px var(--lamp)}
+
+/* velvet */
+.start{padding-top:calc(150px + 2.6rem);background:radial-gradient(75% 30rem at 50% 16rem,#8f2230,#0000),repeating-linear-gradient(90deg,#3b0712 0,#5d101e 34px,#6d1626 48px,#4a0b17 74px,#3b0712 96px)}
+.start::before{content:"";position:absolute;inset:0 0 auto;height:44px;z-index:1;background:url(img/room/cornice.webp) 50% 0/auto 44px repeat-x;box-shadow:0 6px 10px #0a020899}
+.start::after{content:"";position:absolute;inset:38px 0 auto;height:140px;background:url(img/room/swag.webp) 50% 0/256px 140px repeat-x;filter:drop-shadow(0 9px 8px #0a0208b3);pointer-events:none}
+.mood{justify-content:center;gap:.75rem}
+.mood button{background:#24060ecc;box-shadow:inset 0 0 0 1px #d8a852}
+.picks{text-align:center}.picks>p{margin-inline:auto}
+.pick{text-align:center;margin-top:1.9rem}.pick img{box-shadow:0 12px 20px #0a0208a6}.pick span{margin:.8rem auto 0}
+
+.chart{position:relative;margin:.6rem 12px}.mapbox svg{box-shadow:0 18px 34px #06121ab3}.chart .gilt{inset:-20px;--g:66px}
+.place{text-align:center;margin-top:.9rem}.place p{margin-inline:auto}.place img{box-shadow:0 0 0 3px #8a5f22,0 0 0 5px #e9c777}
+.names{justify-content:center}.place h3,.webtext h3{font-size:2rem}
+.webtext{text-align:center}.node text{stroke:#0e2a28}.node .in{stroke:#5d3a12;stroke-width:1.500;opacity:.8}.node.on .in{stroke-width:1.500;stroke:#5d3a12}
+.ties li{border-color:#dbb26455}
+
+/* Low Night */
+.night{background:#0a1222;color:#e6edf2;padding-top:0}
+.night::before{content:"";display:block;height:clamp(19rem,62vw,38rem);background:url(img/room/lownight.jpg) 34% 40%/cover;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000);box-shadow:none}
+.night .wrap{position:relative;margin-top:-3.4rem}
+.night h2,.night .lede{text-shadow:none}
+.secrets{border:0;margin-top:2.2rem;display:grid;gap:1rem}
+.secret,.secret:last-child{border:0;padding:1.05rem 1.1rem;grid-template-columns:3.3rem 1fr;gap:1.15rem;background:linear-gradient(#18263b,#111c2e);box-shadow:inset 0 0 0 1px #3d5470,inset 0 0 0 4px #111c2e,inset 0 0 0 5px #2c405a}
+.secret i{width:3.3rem;height:4.7rem;padding:0 0 .5rem;border-radius:1.65rem 1.65rem 0 0;position:relative;background:linear-gradient(#22354d,#15233a);box-shadow:0 0 0 3px #8a6a3a,0 0 0 4px #2a1a0c,0 5px 0 4px #6e5128}
+.secret i::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,#0000 calc(50% - 1px),#8a6a3a 0 calc(50% + 1px),#0000 0),linear-gradient(#0000 calc(38% - 1px),#8a6a3a 0 calc(38% + 1px),#0000 0 calc(69% - 1px),#8a6a3a 0 calc(69% + 1px),#0000 0)}
+.secret i::before{background:#3a4f68}
+.secret h3{font-size:1.18rem;color:#fff1cf}
+.secret[aria-expanded=true]{background:linear-gradient(#3b2a1c,#1e1a22);box-shadow:inset 0 0 0 1px #c58f45,inset 0 0 0 4px #1e1a22,inset 0 0 0 5px #7d5520}
+.secret[aria-expanded=true] i{background:radial-gradient(circle at 50% 78%,#ffe9a6,#f3a83a 42%,#9c4d12);box-shadow:0 0 0 3px #d9ae62,0 0 0 4px #2a1a0c,0 5px 0 4px #a67a38,0 0 34px 6px #ffb84a88}
+
+/* a man's page */
+dialog{background:radial-gradient(90% 30rem at 50% 70svh,#ffb8661f,#0000),var(--room) 50% 0/200px 300px,#250a22}
+.pic .gilt{--g:74px}.info .fl{width:min(100%,20rem)}
+.info .meta,.info .hook{text-align:center;text-wrap:balance}
+.info h2{text-shadow:0 2px 2px #12030f}
+.info h3{font:400 1.45rem/1.2 Fat,serif;color:var(--lamp)}
+.info .said{border:0;padding:1.3rem 1.3rem;text-align:center;background:#1c0719d9;box-shadow:inset 0 0 0 1px #c58f45,inset 0 0 0 4px #1c0719,inset 0 0 0 5px #7d5520;font-size:1.12rem}
+.info ol{counter-reset:c;list-style:none}.info ol li{counter-increment:c;margin:0;padding:.18rem 0 .18rem 2.1rem;text-indent:0;position:relative}
+.info ol li::before{content:counter(c,upper-roman);position:absolute;left:0;color:var(--c);font-weight:700}
+.hat{background:#1c0719d9;box-shadow:inset 0 0 0 1px #c58f45}
+@media(min-width:760px){
+ .hall::before,.gallery::before,.who::before,.map::before,.start::before{height:64px;background-size:auto 64px}
+ .hall,.gallery,.who,.map{padding-top:calc(6.5rem + 64px)}
+ .start{padding-top:290px}.start::after{top:56px;height:200px;background-size:365px 200px}
+ .hall dl{grid-template-columns:1fr 1fr;gap:2.6rem 3rem}.hall dl div,.hall dl div:nth-child(2){border:0;padding-left:8.2rem;min-height:8.6rem}.hall dt img{width:6.8rem}
+ .seal{width:128px;height:128px;margin-left:-64px;bottom:-50px}
+ .hang{gap:4.4rem 2.6rem;margin-top:4.6rem}.port .gilt{inset:-13px;--g:62px}.port .crest{width:150px;top:-47px}.port b{font-size:1.25rem;margin-top:1.7rem}
+ .bribe{max-width:42rem;margin-inline:auto}
+ .pick{text-align:left}.pick span{margin:0}.place,.webtext{text-align:left}.place p{margin-inline:0}.names{justify-content:flex-start}
+ .chart{margin:22px}.chart .gilt{inset:-30px;--g:96px}
+ .secrets{grid-template-columns:1fr 1fr;gap:1.2rem;align-items:start}.night .wrap{margin-top:-6rem}
+ .pic .gilt{--g:100px}
+}
+/* pictures sit inside their frames, so that nobody loses the top of his head */
+section h2,.place h3,.webtext h3{background-size:100% 1.04em}.place h3,.webtext h3{background-size:100% 1.1em}.paper h2{background:none}
+.hang{gap:3rem 1.75rem}.port .fr{padding:9px}.port .fr>img{object-position:50% 8%}.port .gilt{inset:-9px}
+.chart .gilt{inset:-26px}.chart{margin:.9rem 14px}
+.pic{padding:30px}.info ol li{padding-left:2.55rem}
+.close{margin:8px 8px 0 0;box-shadow:0 0 0 2px #1c0a14}
+@media(min-width:760px){.hall dl div+div{padding-left:8.2rem;min-height:8.6rem}.hang{gap:4.4rem 2.8rem}.port .fr{padding:14px}.chart .gilt{inset:-38px}.chart{margin:30px}.pic{padding:42px}}
