@@ -291,3 +291,5 @@ body.talk .charm b{opacity:1}}
 
 /* === nights only: no white sections, easy on the eyes in a dark room === */
 .paper{color:#f6ead4;background:linear-gradient(#0000 0 0) padding-box,radial-gradient(120% 90% at 50% 30%,#523524,#38231a 78%,#271610)}.paper h2{color:#ffd98f}.sheet{--fog:#233038;--ink:#e6edee}
+.hall dt img{width:6.3rem}.hall dl div,.hall dl div+div{padding-left:7.4rem;min-height:7.9rem}
+@media(min-width:760px){.hall dt img{width:8.4rem}.hall dl div,.hall dl div+div{padding-left:9.8rem;min-height:10.5rem}}
