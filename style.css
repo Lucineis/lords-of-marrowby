@@ -278,3 +278,6 @@ section h2,.place h3,.webtext h3{background-size:100% 1.04em}.place h3,.webtext 
 .pic{padding:30px}.info ol li{padding-left:2.55rem}
 .close{margin:8px 8px 0 0;box-shadow:0 0 0 2px #1c0a14}
 @media(min-width:760px){.hall dl div+div{padding-left:8.2rem;min-height:8.6rem}.hang{gap:4.4rem 2.8rem}.port .fr{padding:14px}.chart .gilt{inset:-38px}.chart{margin:30px}.pic{padding:42px}}
+
+/* the painted bottle, straight off the bar */
+.tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
