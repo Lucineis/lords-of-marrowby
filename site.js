@@ -90,3 +90,5 @@ if(!still){const c=$(".snow"),x=c.getContext("2d");let W,H,on=false,F=[];
  let t0=0;const draw=t=>{if(!on)return;const d=Math.min((t-t0)/1000,.1);t0=t;x.clearRect(0,0,W,H);x.fillStyle="#ffeeda";
   for(const f of F){f.y+=f.v*d;if(f.y>1.02){f.y=-.02;f.x=Math.random()}x.globalAlpha=.3+f.r*.2;x.beginPath();x.arc(f.x*W+Math.sin(t/2400+f.p)*14,f.y*H,f.r,0,7);x.fill()}requestAnimationFrame(draw)};
  new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was)requestAnimationFrame(t=>{t0=t;draw(t)})}).observe(c)}
+// the teacup goes quiet when you stop to read
+{let t;addEventListener("scroll",()=>{document.body.classList.add("talk");clearTimeout(t);t=setTimeout(()=>document.body.classList.remove("talk"),900)},{passive:true})}

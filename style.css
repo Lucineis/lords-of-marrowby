@@ -283,3 +283,7 @@ section h2,.place h3,.webtext h3{background-size:100% 1.04em}.place h3,.webtext 
 .tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
 /* tapping fast is just tapping: no double-tap zoom on phones (pinching still works) */
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+/* the gossip teacup: small, in the corner, and it only talks while you scroll */
+@media(max-width:899px){body .charm{width:46px;right:5px;bottom:max(6px,env(safe-area-inset-bottom))}
+body .charm b{position:absolute;right:0;bottom:calc(100% + 5px);width:max-content;opacity:0;transition:opacity .5s}
+body.talk .charm b{opacity:1}}
