@@ -17,7 +17,7 @@ $(".hang").innerHTML=LORDS.map(m=>`<a class="port" data-hat="${m.id}" href="#${m
 $(".hang").insertAdjacentHTML("afterend",'<div class="bribe" id="hats" tabindex="-1"></div>');
 function count(){const n=hats.length,all=n===LORDS.length;
  document.querySelectorAll("[data-hat]").forEach(a=>a.classList.toggle("robbed",hats.includes(a.dataset.hat)));
- $(".bribe").innerHTML=`<h3>${all?"That's all eleven":"The goat wants eleven hats"}</h3><p>${all?"He's counted them, and he's eaten one. He says that you've earned the bonus chapter.":n?`You've got ${n}. Every lord has one on his page.`:"He's got a bonus chapter of his own, and he won't let you in for nothing. Every lord has a hat on his page. Steal them all."}</p><div class="row" role="img" aria-label="${n} of 11 hats stolen">${LORDS.map((m,i)=>HAT.replace("<svg",`<svg class="${i<n?"on":""}"`)).join("")}</div><div class="btns">${all?'<button class="btn" data-man="bonaparte">Open the bonus chapter</button><button class="btn quiet" id="back">Give the hats back</button>':'<button class="btn" data-man="bonaparte">Bribe him with cake</button>'}</div>`}
+ $(".bribe").innerHTML=`<h3>${all?"That's all of them":"The goat wants all of the hats"}</h3><p>${all?"He's counted them, and he's eaten one. He says that you've earned the bonus chapter.":n?`You've got ${n}. Every lord has one on his page.`:"He's got a bonus chapter of his own, and he won't let you in for nothing. Every lord has a hat on his page. Steal them all."}</p><div class="row" role="img" aria-label="${n} of 11 hats stolen">${LORDS.map((m,i)=>HAT.replace("<svg",`<svg class="${i<n?"on":""}"`)).join("")}</div><div class="btns">${all?'<button class="btn" data-man="bonaparte">Open the bonus chapter</button><button class="btn quiet" id="back">Give the hats back</button>':'<button class="btn" data-man="bonaparte">Bribe him with cake</button>'}</div>`}
 count();
 $(".crooked").onclick=()=>{$("#hats").scrollIntoView({block:"center",behavior:still?"instant":"smooth"});$("#hats").focus({preventScroll:true})};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-man]");if(b)location.hash=b.dataset.man;if(e.target.id==="back"){hats=[];keep();count()}});
@@ -31,7 +31,7 @@ press(goat,bleat);
 const ties=m=>`<ul class="ties">${Object.entries(m.ties).map(([k,v])=>`<li><button data-man="${k}" style="--c:${by(k).c}">${by(k).short}</button><br>${v}</li>`).join("")}</ul>`;
 const dlg=$("#prof");let home=0;
 function hatbox(m){if(!m.hat)return"";const t=hats.includes(m.id);
- return`<div class="hat ${t?"taken":""}">${HAT}<div>${t?`<b>You've got his hat.</b><p>${m.hat}</p><p>${hats.length===LORDS.length?"That's all eleven. The goat will see you now.":`That's ${hats.length} of 11.`}</p>`:`<button class="btn" id="steal">Steal his hat</button>`}</div></div>`}
+ return`<div class="hat ${t?"taken":""}">${HAT}<div>${t?`<b>You've got his hat.</b><p>${m.hat}</p><p>${hats.length===LORDS.length?"That's all of them. The goat will see you now.":`That's ${hats.length} of ${LORDS.length}.`}</p>`:`<button class="btn" id="steal">Steal his hat</button>`}</div></div>`}
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
  const link=(window.BOT_LINKS||{})[m.id];dlg.style.setProperty("--c",m.c);
  dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"><i class="gilt"></i></div><div class="info">
