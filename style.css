@@ -287,3 +287,7 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 @media(max-width:899px){body .charm{width:46px;right:5px;bottom:max(6px,env(safe-area-inset-bottom))}
 body .charm b{position:absolute;right:0;bottom:calc(100% + 5px);width:max-content;opacity:0;transition:opacity .5s}
 body.talk .charm b{opacity:1}}
+
+
+/* === nights only: no white sections, easy on the eyes in a dark room === */
+.paper{color:#f6ead4;background:linear-gradient(#0000 0 0) padding-box,radial-gradient(120% 90% at 50% 30%,#523524,#38231a 78%,#271610)}.paper h2{color:#ffd98f}.sheet{--fog:#233038;--ink:#e6edee}
