@@ -60,7 +60,7 @@ for(const k in MOODS){const b=document.createElement("button");b.dataset.k=k;b.t
 const ms=$("#mapsvg");
 function place(p){ms.querySelectorAll(".pin").forEach(g=>g.setAttribute("aria-pressed",g.dataset.id===p.id));
  const box=$(".place");box.innerHTML=`<h3>${p.name}</h3><p>${p.text}</p><div class="names">${p.who.map(w=>`<button data-man="${w}">${w==="bonaparte"?"Go and look":"Meet "+by(w).short}</button>`).join("")}</div>`;
- pic("scenes/"+p.id,src=>{if(ms.querySelector(`[data-id=${p.id}]`).getAttribute("aria-pressed")==="true"&&!box.querySelector("img")){const im=new Image;im.src=src;im.alt=p.name;box.prepend(im)}})}
+ pic("scenes/"+p.id,src=>{if(ms.querySelector(`[data-id=${p.id}]`).getAttribute("aria-pressed")==="true"&&!box.querySelector("img")){box.insertAdjacentHTML("afterbegin",`<span class="view"><img src="${src}" alt="${p.name}"><i class="gilt"></i></span>`)}})}
 for(const p of PLACES){const g=document.createElementNS(NS,"g");g.setAttribute("class","pin");g.dataset.id=p.id;g.setAttribute("aria-label",p.name);g.setAttribute("transform",`translate(${p.x} ${p.y})`);g.innerHTML='<circle r="22" class="halo"/><circle r="8.500" class="dot"/>';press(g,()=>place(p));ms.append(g)}
 place(PLACES[0]);
 
