@@ -33,8 +33,8 @@ const dlg=$("#prof");let home=0;
 function hatbox(m){if(!m.hat)return"";const t=hats.includes(m.id);
  return`<div class="hat ${t?"taken":""}">${HAT}<div>${t?`<b>You've got his hat.</b><p>${m.hat}</p><p>${hats.length===LORDS.length?"That's all of them. The goat will see you now.":`That's ${hats.length} of ${LORDS.length}.`}</p>`:`<button class="btn" id="steal">Steal his hat</button>`}</div></div>`}
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
- const link=(window.BOT_LINKS||{})[m.id];dlg.style.setProperty("--c",m.c);
- dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"><i class="gilt"></i></div><div class="info">
+ const link=(window.BOT_LINKS||{})[m.id];dlg.style.setProperty("--c",m.c);const room=(window.ROOMS||[]).includes(m.id)?` painted f-${m.id}`:"";
+ dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof${room}"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"><i class="gilt"></i></div><div class="info">
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="meta">${m.bonus?`The bonus chapter. Looks ${m.age}. Lives on ${m.house}, but don't tell anybody.`:`${m.title}, ${m.age}. Lives at ${m.house.replace(/^The /,"the ")}.`}</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.short}</a>`:""}
  <p class="said">"${m.quote}"</p>

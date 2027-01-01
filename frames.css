@@ -1,0 +1,9 @@
+/* painted rooms: the top stays up, the middle repeats, the bottom stays down */
+.f-augustine{--f1:url(img/frames/augustine-top.webp);--f2:url(img/frames/augustine-mid.webp);--f3:url(img/frames/augustine-bot.webp);--t:0.510;--b:0.765;--wall:#11040d;--open:0.4;--sill:0.56}
+.f-jasper{--f1:url(img/frames/jasper-top.webp);--f2:url(img/frames/jasper-mid.webp);--f3:url(img/frames/jasper-bot.webp);--t:0.401;--b:0.757;--wall:#010f11;--open:0.33;--sill:0.46}
+.f-magnus{--f1:url(img/frames/magnus-top.webp);--f2:url(img/frames/magnus-mid.webp);--f3:url(img/frames/magnus-bot.webp);--t:0.468;--b:0.854;--wall:#160605;--open:0.35;--sill:0.52}
+.f-bonaparte{--f1:url(img/frames/bonaparte-top.webp);--f2:url(img/frames/bonaparte-mid.webp);--f3:url(img/frames/bonaparte-bot.webp);--t:0.662;--b:0.721;--wall:#0f050c;--open:0.34;--sill:0.5}
+.f-rafe{--f1:url(img/frames/rafe-top.webp);--f2:url(img/frames/rafe-mid.webp);--f3:url(img/frames/rafe-bot.webp);--t:0.632;--b:0.753;--wall:#150104;--open:0.38;--sill:0.45}
+.f-anton{--f1:url(img/frames/anton-top.webp);--f2:url(img/frames/anton-mid.webp);--f3:url(img/frames/anton-bot.webp);--t:0.690;--b:0.698;--wall:#050810;--open:0.34;--sill:0.43}
+.f-alaric{--f1:url(img/frames/alaric-top.webp);--f2:url(img/frames/alaric-mid.webp);--f3:url(img/frames/alaric-bot.webp);--t:0.642;--b:0.751;--wall:#160204;--open:0.33;--sill:0.5}
+.f-ambrose{--f1:url(img/frames/ambrose-top.webp);--f2:url(img/frames/ambrose-mid.webp);--f3:url(img/frames/ambrose-bot.webp);--t:0.605;--b:0.789;--wall:#090708;--open:0.34;--sill:0.52}

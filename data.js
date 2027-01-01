@@ -129,3 +129,6 @@ window.SECRETS=[
 {w:"Jasper",q:"Why is he so horrible to you?",a:"He isn't Jasper. He's Kit, the twin you loved. It was his brother who died, and their mother was so glad to see Jasper that he couldn't tell her. He's read every letter that you wrote to him."},
 {w:"Magnus",q:"Which of the forty thousand is his favorite?",a:"He can't read. He was sent a warning about the mine, and he was too ashamed to tell anybody that he didn't know what it said. Eleven men drowned."}
 ];
+
+// Everybody with a painted room in img/frames
+window.ROOMS=["augustine","jasper","magnus","bonaparte","rafe","anton","alaric","ambrose"];
