@@ -15,3 +15,23 @@
 .f-evander{--f1:url(img/frames/evander-top.webp);--f2:url(img/frames/evander-mid.webp);--f3:url(img/frames/evander-bot.webp);--t:0.476;--b:0.763;--wall:#060d14;--open:0.36;--sill:0.45}
 .f-silas{--f1:url(img/frames/silas-top.webp);--f2:url(img/frames/silas-mid.webp);--f3:url(img/frames/silas-bot.webp);--t:0.409;--b:0.706;--wall:#0e120c;--open:0.34;--sill:0.61}
 .f-jago{--f1:url(img/frames/jago-top.webp);--f2:url(img/frames/jago-mid.webp);--f3:url(img/frames/jago-bot.webp);--t:0.372;--b:0.587;--wall:#060b13;--open:0.34;--sill:0.5}
+
+/* crisp painted walls for big screens, phones keep the small ones */
+@media(min-width:1000px){
+.f-augustine{--f1:url(img/frames/augustine-top-xl.webp);--f2:url(img/frames/augustine-mid-xl.webp);--f3:url(img/frames/augustine-bot-xl.webp)}
+.f-jasper{--f1:url(img/frames/jasper-top-xl.webp);--f2:url(img/frames/jasper-mid-xl.webp);--f3:url(img/frames/jasper-bot-xl.webp)}
+.f-magnus{--f1:url(img/frames/magnus-top-xl.webp);--f2:url(img/frames/magnus-mid-xl.webp);--f3:url(img/frames/magnus-bot-xl.webp)}
+.f-bonaparte{--f1:url(img/frames/bonaparte-top-xl.webp);--f2:url(img/frames/bonaparte-mid-xl.webp);--f3:url(img/frames/bonaparte-bot-xl.webp)}
+.f-rafe{--f1:url(img/frames/rafe-top-xl.webp);--f2:url(img/frames/rafe-mid-xl.webp);--f3:url(img/frames/rafe-bot-xl.webp)}
+.f-anton{--f1:url(img/frames/anton-top-xl.webp);--f2:url(img/frames/anton-mid-xl.webp);--f3:url(img/frames/anton-bot-xl.webp)}
+.f-alaric{--f1:url(img/frames/alaric-top-xl.webp);--f2:url(img/frames/alaric-mid-xl.webp);--f3:url(img/frames/alaric-bot-xl.webp)}
+.f-ambrose{--f1:url(img/frames/ambrose-top-xl.webp);--f2:url(img/frames/ambrose-mid-xl.webp);--f3:url(img/frames/ambrose-bot-xl.webp)}
+.f-hall{--f1:url(img/frames/hall-top-xl.webp);--f2:url(img/frames/hall-mid-xl.webp);--f3:url(img/frames/hall-bot-xl.webp)}
+.f-coast{--f1:url(img/frames/coast-top-xl.webp);--f2:url(img/frames/coast-mid-xl.webp);--f3:url(img/frames/coast-bot-xl.webp)}
+.f-parlor{--f1:url(img/frames/parlor-top-xl.webp);--f2:url(img/frames/parlor-mid-xl.webp);--f3:url(img/frames/parlor-bot-xl.webp)}
+.f-church{--f1:url(img/frames/church-top-xl.webp);--f2:url(img/frames/church-mid-xl.webp);--f3:url(img/frames/church-bot-xl.webp)}
+.f-gideon{--f1:url(img/frames/gideon-top-xl.webp);--f2:url(img/frames/gideon-mid-xl.webp);--f3:url(img/frames/gideon-bot-xl.webp)}
+.f-evander{--f1:url(img/frames/evander-top-xl.webp);--f2:url(img/frames/evander-mid-xl.webp);--f3:url(img/frames/evander-bot-xl.webp)}
+.f-silas{--f1:url(img/frames/silas-top-xl.webp);--f2:url(img/frames/silas-mid-xl.webp);--f3:url(img/frames/silas-bot-xl.webp)}
+.f-jago{--f1:url(img/frames/jago-top-xl.webp);--f2:url(img/frames/jago-mid-xl.webp);--f3:url(img/frames/jago-bot-xl.webp)}
+}
