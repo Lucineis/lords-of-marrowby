@@ -323,3 +323,25 @@ dialog:has(.painted){background:var(--wallc,#120a10)}
 .painted .info h3{text-align:center}.painted .info ol{columns:1;width:max-content;max-width:100%;margin-inline:auto}.painted .info ol li{font-size:1rem}
 .painted .ties{text-align:center}.painted .hat{text-align:center;grid-template-columns:1fr;justify-items:center;gap:.7rem}
 @media(min-width:760px){.prof.painted{--fw:60rem}.painted .info{padding:2.4rem 0 0}.painted .pic{padding:30px}.painted .pic .gilt{--g:76px}.painted .info ol{columns:2;column-gap:3rem}.painted .pic{width:25rem}}
+/* painted rooms for the main sections */
+section.painted::before{display:none}
+.painted>.wrap{width:min(76%,46rem);margin-inline:auto}
+.painted h2{text-wrap:balance}.painted .lede,.painted dd,.painted .place p,.painted .webtext{text-shadow:0 1px 6px #000d}
+.hall.painted .letter{margin-inline:-.7rem}.hall.painted .paper{padding-inline:1.5rem}
+.hall.painted dl{gap:2.6rem;justify-items:center;text-align:center}
+.hall.painted dl div,.hall.painted dl div+div,.hall.painted dl div:nth-child(2){padding:0;min-height:0}
+.hall.painted dt{font-size:1.55rem}.hall.painted dt img{position:static;display:block;margin:0 auto .7rem;width:8.6rem}
+.map.painted .mapbox{margin-top:2.2rem}.map.painted .chart{margin:.9rem -.3rem}
+.who.painted .webbox svg{width:calc(100% + 2.4rem);margin-inline:-1.2rem}.painted .node text{stroke:#0a110d}
+.names button{padding:.35rem .2rem}
+.night{background:#070d14}.night::before{margin-bottom:-4.5rem}
+.night .painted>.wrap{margin-top:0}
+.night .secret{background:#0b1524e0;box-shadow:none;position:relative;padding:1.35rem 1.15rem;text-align:left}
+.night .secret::before{content:"";position:absolute;inset:0;border:36px solid #0000;border-image:url(img/room/plaque.svg) 44 stretch;pointer-events:none;opacity:.75}
+.night .secret[aria-expanded=true]{background:#2c1d16f0}.night .secret[aria-expanded=true]::before{opacity:1}
+.night .secret,.night .secret[aria-expanded=true]{clip-path:polygon(20px 2px,calc(100% - 20px) 2px,100% 0,100% 100%,0 100%,0 0)}
+@media(min-width:760px){section.painted,.night .painted{--fw:min(104vw,76rem)}.painted>.wrap{width:min(70vw,50rem)}
+ .hall.painted .letter{margin-inline:auto}.hall.painted .paper{padding-inline:4rem}.hall.painted dl{grid-template-columns:1fr 1fr;gap:3rem}
+ .map.painted .mapbox,.who.painted .webbox{grid-template-columns:1fr;justify-items:center}.map.painted .chart{width:min(100%,34rem);margin:30px 0}.painted .place,.painted .webtext{text-align:center;max-width:36rem}.painted .place p{margin-inline:auto}.painted .names{justify-content:center}.who.painted .webbox svg{width:100%;margin:0}}
+.painted .webtext h3,.painted .place h3{text-shadow:none}
+.night{padding-bottom:0}.night .painted{-webkit-mask:linear-gradient(#0000,#000 5.5rem);mask:linear-gradient(#0000,#000 5.5rem)}
