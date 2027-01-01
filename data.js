@@ -131,4 +131,4 @@ window.SECRETS=[
 ];
 
 // Everybody with a painted room in img/frames
-window.ROOMS=["augustine","jasper","magnus","bonaparte","rafe","anton","alaric","ambrose"];
+window.ROOMS=["gideon","evander","silas","jago","augustine","jasper","magnus","bonaparte","rafe","anton","alaric","ambrose"];

@@ -11,3 +11,7 @@
 .f-coast{--f1:url(img/frames/coast-top.webp);--f2:url(img/frames/coast-mid.webp);--f3:url(img/frames/coast-bot.webp);--t:0.484;--b:0.842;--wall:#091117;--open:0.36;--sill:0.63}
 .f-parlor{--f1:url(img/frames/parlor-top.webp);--f2:url(img/frames/parlor-mid.webp);--f3:url(img/frames/parlor-bot.webp);--t:0.482;--b:0.721;--wall:#0a110d;--open:0.44;--sill:0.6}
 .f-church{--f1:url(img/frames/church-top.webp);--f2:url(img/frames/church-mid.webp);--f3:url(img/frames/church-bot.webp);--t:0.664;--b:0.840;--wall:#070d14;--open:0.34;--sill:0.62}
+.f-gideon{--f1:url(img/frames/gideon-top.webp);--f2:url(img/frames/gideon-mid.webp);--f3:url(img/frames/gideon-bot.webp);--t:0.561;--b:0.702;--wall:#130806;--open:0.34;--sill:0.57}
+.f-evander{--f1:url(img/frames/evander-top.webp);--f2:url(img/frames/evander-mid.webp);--f3:url(img/frames/evander-bot.webp);--t:0.476;--b:0.763;--wall:#060d14;--open:0.36;--sill:0.45}
+.f-silas{--f1:url(img/frames/silas-top.webp);--f2:url(img/frames/silas-mid.webp);--f3:url(img/frames/silas-bot.webp);--t:0.409;--b:0.706;--wall:#0e120c;--open:0.34;--sill:0.61}
+.f-jago{--f1:url(img/frames/jago-top.webp);--f2:url(img/frames/jago-mid.webp);--f3:url(img/frames/jago-bot.webp);--t:0.372;--b:0.587;--wall:#060b13;--open:0.34;--sill:0.5}
