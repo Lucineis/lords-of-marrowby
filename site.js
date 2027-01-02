@@ -37,6 +37,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof${room}"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"><i class="gilt"></i></div><div class="info">
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><img class="fl" src="img/room/flourish.webp" width="560" height="70" alt=""><p class="meta">${m.bonus?`The bonus chapter. Looks ${m.age}. Lives on ${m.house}, but don't tell anybody.`:`${m.title}, ${m.age}. Lives at ${m.house.replace(/^The /,"the ")}.`}</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.short}</a>`:""}
+ ${m.bonus?"":`<img class="mban" src="img/banners/${m.id}.webp" alt="">`}
  <p class="said">"${m.quote}"</p>
 
  <h3>His ten chapters</h3><ol>${m.ch.map(c=>`<li>${c}</li>`).join("")}</ol>

@@ -350,3 +350,5 @@ section.painted::before{display:none}
 @media(min-width:760px){.view{margin-inline:0;padding:20px}.view .gilt{--g:54px}}
 
 @media(min-width:1000px){.night::before{background-image:url(img/room/lownight-xl.webp)}}
+/* each man's own banner on his page */
+dialog .mban{display:block;width:100%;height:auto;aspect-ratio:20/7;object-fit:cover;margin:1.8rem auto;box-shadow:0 12px 32px #000a}
