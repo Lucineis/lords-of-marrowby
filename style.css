@@ -348,3 +348,5 @@ section.painted::before{display:none}
 /* a painting of the place you tapped */
 .view{display:block;position:relative;padding:15px;margin:0 -.6rem 1.5rem;filter:drop-shadow(0 12px 16px #000b)}.view img{aspect-ratio:3/2;margin:0;box-shadow:none}.view .gilt{--g:40px}
 @media(min-width:760px){.view{margin-inline:0;padding:20px}.view .gilt{--g:54px}}
+
+@media(min-width:1000px){.night::before{background-image:url(img/room/lownight-xl.webp)}}
